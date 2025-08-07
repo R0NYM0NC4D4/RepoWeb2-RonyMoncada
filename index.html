@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Servicio de Paseo y Cuidado Canino Premium" />
+  <title>Paseo Canino Premium</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Perros Felices, Dueños Tranquilos</h1>
+    <p>Tu mascota en las mejores manos mientras tú trabajas o viajas.</p>
+  </header>
+
+  <section id="hero">
+    {{> hero }}
+  </section>
+
+  <section id="form">
+    <h2>Solicita una primera visita sin compromiso</h2>
+    <form>
+      <input type="text" placeholder="Tu nombre" required />
+      <input type="email" placeholder="Correo electrónico" required />
+      <input type="text" placeholder="Raza de tu perro" />
+      <button type="submit">Enviar</button>
+    </form>
+  </section>
+
+  <section id="testimonios">
+    {{> testimonios }}
+  </section>
+
+  <script src="/variables.js"></script>
+</body>
+</html>
